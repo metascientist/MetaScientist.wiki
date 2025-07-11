@@ -1,5 +1,3 @@
-# **MetaScientist User Documentation**
-
 ## **Table of Contents**
 
 * 1\. System Overview  
