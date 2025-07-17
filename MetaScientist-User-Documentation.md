@@ -36,7 +36,7 @@ Core functionalities include:
 * Generation of scientifically sound research hypotheses  
 * Extraction of inductive biases from existing literature  
 * Development of detailed lattice structure designs  
-* Synthesis of 3D lattice structures based on generated hypotheses  
+* Synthesis of 3D lattice structures based on the generated hypotheses  
 * Refinement of structures to optimize mechanical properties
 
 MetaScientist addresses the key challenges faced by researchers in metamaterial design, including the exponential growth of domain knowledge and the resource-intensive nature of the design process.
@@ -51,12 +51,12 @@ MetaScientist addresses the key challenges faced by researchers in metamaterial 
 
 **Use Cases:**
 
-* Exploration of novel metamaterial designs  
-* Generation of hypotheses for specific mechanical property requirements  
+* Exploration of novel metamaterial concepts and designs  
+* Generation of hypotheses for specific mechanical property (elastic) requirements  
 * Acceleration of the metamaterial design workflow  
 * Educational tool for understanding structure-property relationships in mechanical metamaterials
 
-The system is particularly valuable for researchers seeking to design metamaterials with specific properties (such as high stiffness, negative Poisson's ratio, or damage tolerance) while minimizing the time and resources traditionally required for the discovery process.
+The system is particularly valuable for researchers seeking to 1) develop novel metamaterail ideas and 2) design metamaterials with specific properties (such as high stiffness and negative Poisson's ratio) while minimizing the time and resources traditionally required for the discovery process.
 
 ## **2\. General Usage Guide**
 
@@ -70,7 +70,7 @@ The system is particularly valuable for researchers seeking to design metamateri
 
    * In the sidebar, select your preferred backbone model:  
      * **OpenAI-GPT**: A general-purpose foundation model  
-     * **FT-LLM**: A fine-tuned Llama or Qwen model trained on over 4,000 research papers and 500 books in mechanical metamaterials  
+     * **FT-LLM**: A fine-tuned Llama or Qwen model trained on over 4,000 research papers and 500 books in the field of mechanical metamaterials  
 3. **Choose Research Approach:**
 
    * Select a preset demo from the dropdown or  
@@ -82,7 +82,7 @@ MetaScientist follows a structured workflow divided into two primary phases:
 
 **Phase 1: Hypothesis Generation**
 
-1. Generate high-level hypothesis based on research question  
+1. Generate high-level hypothesis based on specific research question  
 2. Refine hypothesis through expert feedback  
 3. Extract inductive bias from literature  
 4. Generate fine-grained hypothesis with specific parameters
@@ -191,12 +191,12 @@ At each stage, you'll have the opportunity to provide feedback, evaluate outputs
 #### **3.1.4 Step 4: Fine-grained Hypothesis Generation**
 
 **Purpose:**  
- Transform the high-level hypothesis into a detailed lattice structure design with specific mechanical properties.
+ Transform the high-level hypothesis into a detailed lattice structure with specific mechanical properties.
 
 **Interface Elements:**
 
 * Fine-grained hypothesis display with lattice properties  
-* Chat interface for discussion with AI assistant  
+* Chat interface for discussion with an AI assistant  
 * Feedback text area  
 * Additional lattice property dimensions input  
 * "Submit Feedback" button  
@@ -234,12 +234,12 @@ At each stage, you'll have the opportunity to provide feedback, evaluate outputs
 
 1. Review the displayed 3D structure and its properties  
 2. Compare target and actual lattice properties  
-3. Select a specific lattice property to optimize from the dropdown  
+3. Select a specific lattice property from the dropdown list to optimize  
 4. Click "Regenerate Structure" if you want to try generating a different structure  
 5. When satisfied, click "Next Step: Structure Refinement"
 
 **Expected Output:**  
- The system will display a 3D lattice structure visualization and its calculated mechanical properties. You can then proceed to the refinement stage.
+ The system will display a 3D lattice structure and the corresponding calculated mechanical properties. You can then proceed to the refinement stage.
 
 #### **3.2.2 Step 6: Structure Refinement**
 
@@ -368,7 +368,7 @@ At each stage, you'll have the opportunity to provide feedback, evaluate outputs
 * Research Question: "Let's design a 3D printed lattice structure for supporting weights. The weight is 10 kg and the lattice structure is about 5 cm in size. The material is polymer with modulus of 20 GPa and strength of 5 MPa. Please design a periodic lattice structure with minimum material usage."  
 * Preset Feedback (Stage 2): "Please use the most efficient lattice structures, e.g., lattice structures that are known for high stiffness and strength."  
 * Preset Papers: "Ultralight, Ultrastiff Mechanical Metamaterials"  
-* Preset Feedback (Stage 4): "Octet lattice is a cubic material, there are constraints on its modulus and Poisson's ratio. For instance, the three Young's modulus should be the same. In addition, the strength of the lattice should be considered in finalizing the design, since we want the lattice to be safely supporting a weight."
+* Preset Feedback (Stage 4): "Octet lattice is a cubic material, there are constraints on its modulus and Poisson's ratio. For instance, the modulus in the x, y, and z directions should be the same. In addition, the strength of the lattice should be considered in finalizing the design, since we want the lattice to be safely supporting a weight."
 
 **Running the Demo:**
 
@@ -376,7 +376,7 @@ At each stage, you'll have the opportunity to provide feedback, evaluate outputs
 2. Click "Generate Hypothesis"  
 3. Review the generated hypothesis (typically recommending octet-truss lattice structure)  
 4. Select "Preset feedback" and "Preset paper link" if available  
-5. Progress through each stage, observing how the system refines the design based on physical constraints
+5. Progress through each stage, observing how the system refines the design based on the physical constraints
 
 **Key Features:**
 
@@ -393,7 +393,7 @@ At each stage, you'll have the opportunity to provide feedback, evaluate outputs
 
 **Preset Content:**
 
-* Research Question: "Our task is to design a lattice structure for the fingertip of a robotics hand with the size of a human hand. We need to determine what material, lattice unit cell, and volume fraction to use. Note that we want the lattice structure-based fingertip to have mechanical properties close to that of an actual human hand and is capable of having large deformation repeatedly. The designed lattice structure will be printed by a Formlab 3D printer."  
+* Research Question: "Our task is to design a lattice structure for the fingertip of a robotic hand with the size of a human hand. We need to determine what material, lattice unit cell, and volume fraction to use. Note that we want the lattice structure-based fingertip to have mechanical properties close to that of an actual human hand and is capable of having large deformation repeatedly. The designed lattice structure will be printed by a Formlab 3D printer."  
 * Preset Feedback (Stage 2): "Secant modulus of the human fingertip is about 0.05 MPa."  
 * Preset Papers: “Contact mechanics of the human finger pad under compressive loads”  
 * Preset Feedback (Stage 4): "We want to use lattice types that have isotropic mechanical behavior. It should also provide efficient space-filling and uniform deformation characteristics."
@@ -459,7 +459,9 @@ At each stage, you'll have the opportunity to provide feedback, evaluate outputs
 
 **Key Features:**
 
-* Addresses multifunctional design requirements (mechanical, thermal, safety)  
+* Focuses on the hypothesis generation capability instead of the 3D structure synthesis
+* Demonstrates the capability of the model in proposing novel hypotheses that addresses complex real world application oriented problems with with multiple constraints
+* Addresses the capability of the model in addressing multifunctional design requirements (mechanical, thermal, safety) 
 * Demonstrates compliance with industry standards for fire resistance  
 * Highlights the relationship between structural design and energy dissipation mechanisms  
 * Showcases considerations for different failure modes under thermal and mechanical loading  
